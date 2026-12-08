@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 3: Forms and Tables</title>
+</head>
+<body>
+  <h1>Contact Form</h1>
+  <form>
+    <label for="name">Name:</label><br>
+    <input type="text" id="name" name="name" required><br><br>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <label for="topic">Topic:</label><br>
+    <select id="topic" name="topic">
+      <option>Project</option>
+      <option>Job</option>
+      <option>Question</option>
+    </select><br><br>
+
+    <label for="message">Message:</label><br>
+    <textarea id="message" name="message" rows="4" cols="30"></textarea><br><br>
+
+    <label for="phone">Phone:</label><br>
+    <input type="tel" id="phone" name="phone">
+
+    <button type="submit">Send</button>
+  </form>
+
+  <h1>Class Timetable</h1>
+  <table border="1" cellpadding="6">
+    <thead>
+      <tr>
+        <th>Day</th>
+        <th>Time</th>
+        <th>Course</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Monday</td>
+        <td>8:00 - 10:00</td>
+        <td>Machine Learning</td>
+      </tr>
+      <tr>
+        <td>Tuesday</td>
+        <td>10:00 - 12:00</td>
+        <td>Data Science</td>
+      </tr>
+      <tr>
+        <td>Wednesday</td>
+        <td>14:00 - 16:00</td>
+        <td>Distributed Systems</td>
+      </tr>
+      <tr>
+        <td>Thursday</td>
+        <td>16:00 - 18:00</td>
+        <td>Database Administration</td>
+      </tr>
+      <tr>
+        <td>Friday</td>
+        <td>8:00 - 10:00</td>
+        <td>Unix programming</td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+</html>
